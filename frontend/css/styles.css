@@ -1,0 +1,96 @@
+body{
+  font-family:Arial,sans-serif;
+  margin:0;
+  padding:0;
+  /* background-color: aquamarine; */
+}
+
+.nav{display:flex;
+  gap:0rem;
+  padding:1rem;
+  background:#f4f4f4;
+  align-items:center;
+  width: 100%;
+  height: 3rem;
+  background-color: bisque;
+  justify-content: flex-start;
+}
+
+nav span a {
+  justify-content: space-around;
+  margin-left: 20px;
+  color: black;
+  text-decoration: none;
+}
+
+nav .ngo-listing-logo {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+}
+
+
+.nav .logo{
+  text-decoration:none;
+  background-color: rgb(160, 95, 121);
+  padding: 8px 10px 8px 20px;
+  color: aliceblue;
+  height: 1.3em;
+  width: 6em;
+  font-weight: bold;
+  font-family: cursive ;
+  border-top-left-radius: 26px;
+  border-bottom-right-radius: 26px;
+}
+
+
+main section{
+  padding:1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-image: url("https://media.istockphoto.com/id/1453023042/photo/giving-free-food-to-the-homeless-volunteers-feed-chiangmais-hungry-and-homeless-meal.jpg?s=612x612&w=0&k=20&c=OazE0oDzuROlxr9eZI8SM7fNj_OStjRTh3hc4cDYq7o=");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 28.5rem;
+}
+
+main h1 {
+  color: rgb(7, 0, 0);
+  font-size: 100px;
+  font-style: italic;
+  font-family: cursive;
+  font-weight: bolder;
+}
+
+main p {
+  color: rgb(7, 0, 0);
+  font-size: 20px;
+  font-style: italic;
+  padding-bottom: 200px;
+  font-weight: bolder;
+}
+
+/* .card{
+  border:1px solid #ddd;
+  padding:0.8rem;
+  margin:0.6rem 0;
+  border-radius:6px;
+} */
+
+
+/* input,textarea,select{
+  display:block;
+  margin:0.5rem 0;
+  padding:0.5rem;
+  width:100%;
+  max-width:500px;
+} */
+
+button{
+  padding:0.5rem 0.8rem;
+  margin:0.2rem;
+}

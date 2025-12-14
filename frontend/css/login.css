@@ -1,0 +1,100 @@
+*{
+  padding: 0%;
+  margin: 0%;
+}
+body{
+  font-family:Arial,sans-serif;
+  margin:0;
+  padding:0;
+  /* background-color: aquamarine; */
+  width: 100%;
+}
+
+.nav{display:flex;
+  gap:1rem;
+  padding:1rem;
+  background:#f4f4f4;
+  align-items:center;
+  width: 100%;
+  height: 3rem;
+  background-color: bisque;
+}
+
+.nav a{
+  text-decoration:none;
+  background-color: rgb(160, 95, 121);
+  padding: 8px 10px 8px 20px;
+  color: aliceblue;
+  height: 1.3em;
+  width: 6em;
+  font-weight: bold;
+  font-family: cursive ;
+  border-top-left-radius: 26px;
+  border-bottom-right-radius: 26px;
+}
+
+main{
+  padding:1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+main p {
+  margin: 15px;
+}
+
+#googleLogin {
+  margin-top: 20px;
+}
+
+.card{
+  border:1px solid #ddd;
+  padding:0.8rem;
+  margin:0.6rem 0;
+  border-radius:6px;
+}
+
+
+input,textarea,select{
+  display:block;
+  margin:0.5rem 0;
+  padding:0.5rem;
+  width:100%;
+  max-width:500px;
+}
+
+
+button{
+  padding:0.5rem 0.8rem;
+  margin:0.2rem;
+}
+
+.login-btn {
+   padding:0.5rem 0.8rem;
+  margin:0.2rem;
+  border-radius: 10px;
+  width: 8em;
+  background-color: whitesmoke;
+  border: 1.5px solid black;
+}
+
+.login-btn :hover {
+  background-color: aqua;
+  transition: 0.3s;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 16em;
+}
+
+.login-input-field {
+  border-radius: 10px;
+  height: 20px;
+  border: 1.5px solid black;
+}

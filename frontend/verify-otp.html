@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Verify OTP</title><link rel="stylesheet" href="css/styles.css"></head><body>
+<nav class="nav"><a href="index.html">FoodShare</a></nav>
+<main>
+  <h2>Verify OTP</h2>
+  <form id="otpForm">
+    <input id="otpEmail" placeholder="Email" required />
+    <input id="otpCode" placeholder="OTP (6 digits)" required />
+    <button type="submit">Verify OTP</button>
+  </form>
+</main>
+<script src="js/api.js"></script>
+<script>
+document.getElementById('otpForm').addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  const email = document.getElementById('otpEmail').value;
+  const otp = document.getElementById('otpCode').value;
+  try { await apiPost('/otp/verify', { email, otp }); alert('Verified — you may now reset your password'); window.location.href = 'reset-password-form.html?email='+encodeURIComponent(email); } catch (err){ alert(err.message || 'OTP failed'); }
+});
+</script>
+</body></html>
